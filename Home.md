@@ -1,0 +1,1 @@
+Developed for the final year individual project for my bachelors. Distributed Enterprises and Services System Network. This is a network of independent Enterprise Information Systems, Services and an Integration System forming a network of systems. 
